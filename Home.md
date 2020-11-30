@@ -26,8 +26,10 @@
   - [Sessions.Templates.History](./Sessions_Templates_History)
   - [Sessions.Templates.History.Context](./Sessions_Templates_History_Context)
   - [KognitaViews](./KognitaViews)
-  - [Pages](./Pages)
-  - [Pages.Landing](./Pages_Landing)
+  - [Pages](./Pages):
+    A Structure to group different pages
+  - [Pages.Landing](./Pages_Landing):
+    A page giving an overview for the users landing on the website
   - [Pages.Landing.Context](./Pages_Landing_Context)
   - [LectureNote.Templates](./LectureNote_Templates)
   - [LectureNote.Templates.Overview](./LectureNote_Templates_Overview)
@@ -65,9 +67,14 @@
   - [Subject.Templates.ListComponent](./Subject_Templates_ListComponent)
   - [Subject.Templates.ListComponent.Context](./Subject_Templates_ListComponent_Context)
   - [Subject.Templates](./Subject_Templates)
-  - [Subject.Templates.ListOverview](./Subject_Templates_ListOverview)
-  - [Subject.Templates.ListOverview.Context](./Subject_Templates_ListOverview_Context)
-  - [Subject.Templates.Compendium](./Subject_Templates_Compendium)
+  - [Subject.Templates.ListOverview](./Subject_Templates_ListOverview):
+    A template displaying a list of all subjects
+    Should probably be renamed to a Dashboard as it is getting more functions
+    And are a landing page for logged inn users
+  - [Subject.Templates.ListOverview.Context](./Subject_Templates_ListOverview_Context):
+    The context needed to render the template
+  - [Subject.Templates.Compendium](./Subject_Templates_Compendium):
+    Presenting an compendum for in a given subject
   - [Subject.Templates.Compendium.Context](./Subject_Templates_Compendium_Context)
   - [TaskSolution.Templates.UnverifiedList](./TaskSolution_Templates_UnverifiedList)
   - [TaskSolution.Templates](./TaskSolution_Templates)

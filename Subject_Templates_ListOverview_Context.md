@@ -1,5 +1,7 @@
 # Subject.Templates.ListOverview.Context
 
+The context needed to render the template
+
 ``` swift
 public struct Context
 ```
