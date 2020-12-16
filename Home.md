@@ -18,6 +18,14 @@
   - [User.Templates.VerifyMail.Context](./User_Templates_VerifyMail_Context)
   - [FormGroup](./FormGroup)
   - [AttributeBuilder](./AttributeBuilder)
+  - [Pages.AuthenticatedDashboard](./Pages_AuthenticatedDashboard)
+  - [Pages.AuthenticatedDashboard.Context](./Pages_AuthenticatedDashboard_Context):
+    The context needed to render the template
+  - [Pages.UnauthenticatedDashboard](./Pages_UnauthenticatedDashboard)
+  - [Pages.UnauthenticatedDashboard.Context](./Pages_UnauthenticatedDashboard_Context):
+    The context needed to render the template
+  - [Pages.DashboardSubjectList](./Pages_DashboardSubjectList)
+  - [Pages.DashboardSubjectList.Context](./Pages_DashboardSubjectList_Context)
   - [Pages.NotFoundError](./Pages_NotFoundError)
   - [Pages.ServerError](./Pages_ServerError)
   - [ExamSession.Templates.Result](./ExamSession_Templates_Result)
@@ -64,6 +72,8 @@
   - [Subject.Templates.Create.Context](./Subject_Templates_Create_Context)
   - [Subject.Templates.Details](./Subject_Templates_Details)
   - [Subject.Templates.Details.Context](./Subject_Templates_Details_Context)
+  - [Subject.Templates.Details.Unauthenticated](./Subject_Templates_Details_Unauthenticated)
+  - [Subject.Templates.Details.Unauthenticated.Context](./Subject_Templates_Details_Unauthenticated_Context)
   - [Subject.Templates.ListComponent](./Subject_Templates_ListComponent)
   - [Subject.Templates.ListComponent.Context](./Subject_Templates_ListComponent_Context)
   - [Subject.Templates](./Subject_Templates)
