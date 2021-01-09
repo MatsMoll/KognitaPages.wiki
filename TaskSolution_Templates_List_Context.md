@@ -6,8 +6,8 @@ public struct Context
 
 ## Initializers
 
-### `init(user:solutions:)`
+### `init(user:solutionResources:)`
 
 ``` swift
-public init(user: User, solutions: [TaskSolution.Response])
+public init(user: User, solutionResources: TaskSolution.Resources)
 ```

@@ -17,6 +17,8 @@
   - [User.Templates.VerifyMail](./User_Templates_VerifyMail)
   - [User.Templates.VerifyMail.Context](./User_Templates_VerifyMail_Context)
   - [FormGroup](./FormGroup)
+  - [MaterialDesignIcon](./MaterialDesignIcon)
+  - [MaterialDesignIcon.Icons](./MaterialDesignIcon_Icons)
   - [AttributeBuilder](./AttributeBuilder)
   - [Pages.AuthenticatedDashboard](./Pages_AuthenticatedDashboard)
   - [Pages.AuthenticatedDashboard.Context](./Pages_AuthenticatedDashboard_Context):
@@ -53,6 +55,8 @@
   - [PracticeSession.Templates.Result](./PracticeSession_Templates_Result)
   - [PracticeSession.Templates.Result.Context](./PracticeSession_Templates_Result_Context)
   - [PractiseSessionResultActionPanel](./PractiseSessionResultActionPanel)
+  - [ResourceViewModel](./ResourceViewModel)
+  - [ResourceViewModel.URLDescription](./ResourceViewModel_URLDescription)
   - [SubjectTest.Templates.List](./SubjectTest_Templates_List)
   - [SubjectTest.Templates.List.Context](./SubjectTest_Templates_List_Context)
   - [SubjectTest.Templates.Modify](./SubjectTest_Templates_Modify)
