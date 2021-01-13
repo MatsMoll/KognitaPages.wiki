@@ -90,6 +90,9 @@
   - [Subject.Templates.Compendium](./Subject_Templates_Compendium):
     Presenting an compendum for in a given subject
   - [Subject.Templates.Compendium.Context](./Subject_Templates_Compendium_Context)
+  - [ResourceCardList](./ResourceCardList)
+  - [ResourceCardList.Context](./ResourceCardList_Context)
+  - [TermCreateModal](./TermCreateModal)
   - [TaskSolution.Templates.UnverifiedList](./TaskSolution_Templates_UnverifiedList)
   - [TaskSolution.Templates](./TaskSolution_Templates)
   - [TaskSolution.Templates.List](./TaskSolution_Templates_List)
