@@ -55,6 +55,8 @@
   - [PracticeSession.Templates.Result](./PracticeSession_Templates_Result)
   - [PracticeSession.Templates.Result.Context](./PracticeSession_Templates_Result_Context)
   - [PractiseSessionResultActionPanel](./PractiseSessionResultActionPanel)
+  - [ResourceCardList](./ResourceCardList)
+  - [ResourceCardList.Context](./ResourceCardList_Context)
   - [ResourceViewModel](./ResourceViewModel)
   - [ResourceViewModel.URLDescription](./ResourceViewModel_URLDescription)
   - [SubjectTest.Templates.List](./SubjectTest_Templates_List)
@@ -90,8 +92,6 @@
   - [Subject.Templates.Compendium](./Subject_Templates_Compendium):
     Presenting an compendum for in a given subject
   - [Subject.Templates.Compendium.Context](./Subject_Templates_Compendium_Context)
-  - [ResourceCardList](./ResourceCardList)
-  - [ResourceCardList.Context](./ResourceCardList_Context)
   - [TermCreateModal](./TermCreateModal)
   - [TaskSolution.Templates.UnverifiedList](./TaskSolution_Templates_UnverifiedList)
   - [TaskSolution.Templates](./TaskSolution_Templates)

@@ -58,6 +58,12 @@ case minus
 case eye
 ```
 
+### `emojiSadOutline`
+
+``` swift
+case emojiSadOutline
+```
+
 ### `close`
 
 ``` swift
