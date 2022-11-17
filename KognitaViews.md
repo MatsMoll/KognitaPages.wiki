@@ -1,7 +1,7 @@
 # KognitaViews
 
 ``` swift
-public struct KognitaViews
+public struct KognitaViews 
 ```
 
 ## Methods
@@ -9,5 +9,5 @@ public struct KognitaViews
 ### `renderer(rootURL:renderer:)`
 
 ``` swift
-public static func renderer(rootURL: String, renderer: HTMLRenderer) throws
+public static func renderer(rootURL: String, renderer: HTMLRenderer) throws 
 ```

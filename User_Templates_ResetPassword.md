@@ -1,5 +1,1 @@
-# User.Templates.ResetPassword
-
-``` swift
-public struct ResetPassword
-```
+# Extensions on User.Templates.ResetPassword

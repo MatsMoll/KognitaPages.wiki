@@ -3,5 +3,5 @@
 A Structure to group different pages
 
 ``` swift
-public struct Pages
+public struct Pages 
 ```

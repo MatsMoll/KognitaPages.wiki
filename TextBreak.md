@@ -1,7 +1,7 @@
 # TextBreak
 
 ``` swift
-public enum TextBreak
+public enum TextBreak: String 
 ```
 
 ## Inheritance
@@ -19,7 +19,7 @@ case wrap
 ### `noWrap`
 
 ``` swift
-case noWrap
+case noWrap = "nowrap"
 ```
 
 ### `` `break` ``

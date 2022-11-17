@@ -1,7 +1,7 @@
 # LoginPage.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(showCookieMessage:errorMessage:)`
 
 ``` swift
-public init(showCookieMessage: Bool, errorMessage: String? = nil)
+public init(showCookieMessage: Bool, errorMessage: String? = nil) 
 ```

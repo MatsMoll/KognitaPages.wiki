@@ -5,7 +5,7 @@ Should probably be renamed to a Dashboard as it is getting more functions
 And are a landing page for logged inn users
 
 ``` swift
-public struct ListOverview: HTMLTemplate
+public struct ListOverview: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public struct ListOverview: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -25,5 +25,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

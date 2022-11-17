@@ -1,7 +1,7 @@
 # Sessions.Templates.History
 
 ``` swift
-public struct History: HTMLTemplate
+public struct History: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct History: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

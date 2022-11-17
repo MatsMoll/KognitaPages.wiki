@@ -1,7 +1,7 @@
 # Pages.ServerError
 
 ``` swift
-public struct ServerError: HTMLPage
+public struct ServerError: HTMLPage 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ServerError: HTMLPage
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

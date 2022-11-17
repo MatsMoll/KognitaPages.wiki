@@ -1,7 +1,7 @@
 # TaskDiscussion.Templates.UserDiscussions
 
 ``` swift
-public struct UserDiscussions: HTMLTemplate
+public struct UserDiscussions: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct UserDiscussions: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

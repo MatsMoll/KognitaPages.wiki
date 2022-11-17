@@ -1,7 +1,7 @@
 # Subject.Templates.Create.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:subjectInfo:)`
 
 ``` swift
-public init(user: User, subjectInfo: Subject? = nil)
+public init(user: User, subjectInfo: Subject? = nil) 
 ```

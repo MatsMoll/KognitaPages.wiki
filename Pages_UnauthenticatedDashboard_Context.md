@@ -3,7 +3,7 @@
 The context needed to render the template
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -11,5 +11,5 @@ public struct Context
 ### `init(subjects:showCoockieMessage:)`
 
 ``` swift
-public init(subjects: [Subject.ListOverview], showCoockieMessage: Bool)
+public init(subjects: [Subject.ListOverview], showCoockieMessage: Bool) 
 ```

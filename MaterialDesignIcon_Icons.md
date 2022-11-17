@@ -1,7 +1,7 @@
 # MaterialDesignIcon.Icons
 
 ``` swift
-public enum Icons
+public enum Icons: String 
 ```
 
 ## Inheritance
@@ -25,13 +25,13 @@ case note
 ### `multipleNotes`
 
 ``` swift
-case multipleNotes
+case multipleNotes = "note-multiple"
 ```
 
 ### `noteWithText`
 
 ``` swift
-case noteWithText
+case noteWithText = "note-text"
 ```
 
 ### `check`
@@ -43,7 +43,7 @@ case check
 ### `checkAll`
 
 ``` swift
-case checkAll
+case checkAll = "check-all"
 ```
 
 ### `minus`
@@ -61,7 +61,7 @@ case eye
 ### `emojiSadOutline`
 
 ``` swift
-case emojiSadOutline
+case emojiSadOutline = "emoticon-sad-outline"
 ```
 
 ### `close`
@@ -79,31 +79,31 @@ case delete
 ### `avTime`
 
 ``` swift
-case avTime
+case avTime = "av-time"
 ```
 
 ### `cameraTime`
 
 ``` swift
-case cameraTime
+case cameraTime = "camera-time"
 ```
 
 ### `timerSand`
 
 ``` swift
-case timerSand
+case timerSand = "timer-sand"
 ```
 
 ### `timerSandFull`
 
 ``` swift
-case timerSandFull
+case timerSandFull = "timer-sand-full"
 ```
 
 ### `timerSandEmpty`
 
 ``` swift
-case timerSandEmpty
+case timerSandEmpty = "timer-sand-empty"
 ```
 
 ### `timer`
@@ -115,7 +115,7 @@ case timer
 ### `timerOff`
 
 ``` swift
-case timerOff
+case timerOff = "timer-off"
 ```
 
 ### `teach`
@@ -127,7 +127,7 @@ case teach
 ### `emoticonExcited`
 
 ``` swift
-case emoticonExcited
+case emoticonExcited = "emoticon-excited"
 ```
 
 ### `trophy`
@@ -139,13 +139,13 @@ case trophy
 ### `trophyAwared`
 
 ``` swift
-case trophyAwared
+case trophyAwared = "trophy-awared"
 ```
 
 ### `trophyOutline`
 
 ``` swift
-case trophyOutline
+case trophyOutline = "trophy-outline"
 ```
 
 ### `star`
@@ -157,43 +157,43 @@ case star
 ### `starOutline`
 
 ``` swift
-case starOutline
+case starOutline = "star-outline"
 ```
 
 ### `chevronDown`
 
 ``` swift
-case chevronDown
+case chevronDown = "chevron-down"
 ```
 
 ### `arrowLeft`
 
 ``` swift
-case arrowLeft
+case arrowLeft = "arrow-left"
 ```
 
 ### `arrowRight`
 
 ``` swift
-case arrowRight
+case arrowRight = "arrow-right"
 ```
 
 ### `accountCircle`
 
 ``` swift
-case accountCircle
+case accountCircle = "account-circle"
 ```
 
 ### `formatListBulleted`
 
 ``` swift
-case formatListBulleted
+case formatListBulleted = "format-list-bulleted"
 ```
 
 ### `viewList`
 
 ``` swift
-case viewList
+case viewList = "view-list"
 ```
 
 ### `history`
@@ -211,43 +211,43 @@ case heart
 ### `heartOutline`
 
 ``` swift
-case heartOutline
+case heartOutline = "heart-outline"
 ```
 
 ### `messageReplyText`
 
 ``` swift
-case messageReplyText
+case messageReplyText = "message-reply-text"
 ```
 
 ### `testTube`
 
 ``` swift
-case testTube
+case testTube = "test-tube"
 ```
 
 ### `dotsVertical`
 
 ``` swift
-case dotsVertical
+case dotsVertical = "dots-vertical"
 ```
 
 ### `reorderHorizontal`
 
 ``` swift
-case reorderHorizontal
+case reorderHorizontal = "reorder-horizontal"
 ```
 
 ### `reorderVertical`
 
 ``` swift
-case reorderVertical
+case reorderVertical = "reorder-vertical"
 ```
 
 ### `email`
 
 ``` swift
-case email
+case email = "telegram"
 ```
 
 ### `reload`
@@ -259,7 +259,7 @@ case reload
 ### `backupRestore`
 
 ``` swift
-case backupRestore
+case backupRestore = "backup-restore"
 ```
 
 ### `loop`
@@ -277,13 +277,13 @@ case send
 ### `commentQuestion`
 
 ``` swift
-case commentQuestion
+case commentQuestion = "comment-question"
 ```
 
 ### `openBook`
 
 ``` swift
-case openBook
+case openBook = "book-open-variant"
 ```
 
 ### `login`
@@ -295,13 +295,13 @@ case login
 ### `accountPlus`
 
 ``` swift
-case accountPlus
+case accountPlus = "account-plus"
 ```
 
 ### `fileDocument`
 
 ``` swift
-case fileDocument
+case fileDocument = "file-document"
 ```
 
 ### `video`

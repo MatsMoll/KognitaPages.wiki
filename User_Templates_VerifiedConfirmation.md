@@ -1,7 +1,7 @@
 # User.Templates.VerifiedConfirmation
 
 ``` swift
-public struct VerifiedConfirmation: HTMLPage
+public struct VerifiedConfirmation: HTMLPage 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct VerifiedConfirmation: HTMLPage
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

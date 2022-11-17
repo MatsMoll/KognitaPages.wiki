@@ -1,7 +1,7 @@
 # ResourceViewModel.URLDescription
 
 ``` swift
-public struct URLDescription
+public struct URLDescription 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct URLDescription
 ### `init(url:callToAction:)`
 
 ``` swift
-public init(url: String, callToAction: String)
+public init(url: String, callToAction: String) 
 ```

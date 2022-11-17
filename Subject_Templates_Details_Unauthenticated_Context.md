@@ -1,7 +1,7 @@
 # Subject.Templates.Details.Unauthenticated.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(details:showCookieMessage:)`
 
 ``` swift
-public init(details: Subject.Details, showCookieMessage: Bool)
+public init(details: Subject.Details, showCookieMessage: Bool) 
 ```

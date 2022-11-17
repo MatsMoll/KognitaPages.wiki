@@ -1,7 +1,7 @@
 # TaskSolution.Templates.List
 
 ``` swift
-public struct List: HTMLTemplate
+public struct List: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct List: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

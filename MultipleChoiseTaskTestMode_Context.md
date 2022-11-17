@@ -1,7 +1,7 @@
 # MultipleChoiseTaskTestMode.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:task:)`
 
 ``` swift
-public init(user: User, task: SubjectTest.MultipleChoiseTaskContent)
+public init(user: User, task: SubjectTest.MultipleChoiseTaskContent) 
 ```

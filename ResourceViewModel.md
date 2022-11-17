@@ -1,7 +1,7 @@
 # ResourceViewModel
 
 ``` swift
-public struct ResourceViewModel
+public struct ResourceViewModel 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct ResourceViewModel
 ### `init(icon:url:title:secondaryTitle:tetriaryTitle:quartileTitle:)`
 
 ``` swift
-public init(icon: MaterialDesignIcon.Icons, url: ResourceViewModel.URLDescription?, title: String, secondaryTitle: String, tetriaryTitle: String? = nil, quartileTitle: String? = nil)
+public init(icon: MaterialDesignIcon.Icons, url: ResourceViewModel.URLDescription?, title: String, secondaryTitle: String, tetriaryTitle: String? = nil, quartileTitle: String? = nil) 
 ```

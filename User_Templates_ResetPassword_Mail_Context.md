@@ -1,7 +1,7 @@
 # User.Templates.ResetPassword.Mail.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:token:)`
 
 ``` swift
-public init(user: User, token: User.ResetPassword.Token)
+public init(user: User, token: User.ResetPassword.Token) 
 ```

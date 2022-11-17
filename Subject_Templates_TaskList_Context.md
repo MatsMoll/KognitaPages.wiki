@@ -1,7 +1,7 @@
 # Subject.Templates.TaskList.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(userID:isModerator:tasks:)`
 
 ``` swift
-public init(userID: User.ID, isModerator: Bool, tasks: [CreatorTaskContent])
+public init(userID: User.ID, isModerator: Bool, tasks: [CreatorTaskContent]) 
 ```

@@ -1,7 +1,7 @@
 # SubjectTest.Templates.List
 
 ``` swift
-public struct List: HTMLTemplate
+public struct List: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct List: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

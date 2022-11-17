@@ -1,7 +1,7 @@
 # TaskPreviewTemplate.Responses
 
 ``` swift
-struct Responses: HTMLTemplate
+struct Responses: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ struct Responses: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

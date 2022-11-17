@@ -1,7 +1,9 @@
 # AttributeBuilder
 
 ``` swift
-@_functionBuilder public class AttributeBuilder
+@_functionBuilder
+/// Builds a list of `AddabeAttributeNode`
+public class AttributeBuilder 
 ```
 
 ## Methods
@@ -11,7 +13,7 @@
 Builds a list
 
 ``` swift
-public static func buildBlock(_ children: AddableAttributeNode) -> [AddableAttributeNode]
+public static func buildBlock(_ children: AddableAttributeNode...) -> [AddableAttributeNode] 
 ```
 
 #### Parameters

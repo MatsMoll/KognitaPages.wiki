@@ -1,7 +1,7 @@
 # TypingTask.Templates.CreateDraft
 
 ``` swift
-public struct CreateDraft: HTMLTemplate
+public struct CreateDraft: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct CreateDraft: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

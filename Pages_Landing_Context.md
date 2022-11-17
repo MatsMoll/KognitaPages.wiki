@@ -1,13 +1,13 @@
 # Pages.Landing.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
 
-### `init(showCookieMessage:)`
+### `init(showCookieMessage:numberOfCompletedTasks:numberOfUsers:)`
 
 ``` swift
-public init(showCookieMessage: Bool)
+public init(showCookieMessage: Bool, numberOfCompletedTasks: Int, numberOfUsers: Int) 
 ```

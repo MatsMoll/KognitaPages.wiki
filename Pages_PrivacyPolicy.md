@@ -1,7 +1,7 @@
 # Pages.PrivacyPolicy
 
 ``` swift
-public struct PrivacyPolicy: HTMLTemplate
+public struct PrivacyPolicy: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct PrivacyPolicy: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

@@ -1,7 +1,7 @@
 # LectureNote.Templates.Overview
 
 ``` swift
-public struct Overview: HTMLTemplate
+public struct Overview: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -21,7 +21,7 @@ public typealias Context = LectureNote
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -29,5 +29,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

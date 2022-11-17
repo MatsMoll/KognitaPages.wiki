@@ -1,7 +1,7 @@
 # TypingTask.Templates.CreateDraft.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:content:)`
 
 ``` swift
-public init(user: User, content: TypingTask.ModifyContent)
+public init(user: User, content: TypingTask.ModifyContent) 
 ```

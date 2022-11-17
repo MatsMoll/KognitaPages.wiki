@@ -1,7 +1,7 @@
 # User.Templates.ResetPassword.Start.Context.States
 
 ``` swift
-public enum States
+public enum States 
 ```
 
 ## Enumeration Cases

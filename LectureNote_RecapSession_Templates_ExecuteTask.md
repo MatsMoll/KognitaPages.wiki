@@ -1,7 +1,7 @@
 # LectureNote.RecapSession.Templates.ExecuteTask
 
 ``` swift
-public struct ExecuteTask: HTMLTemplate
+public struct ExecuteTask: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ExecuteTask: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

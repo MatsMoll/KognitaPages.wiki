@@ -1,5 +1,5 @@
 # Strings
 
 ``` swift
-public class Strings
+public class Strings 
 ```

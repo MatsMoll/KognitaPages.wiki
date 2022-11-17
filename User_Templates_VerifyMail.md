@@ -1,7 +1,7 @@
 # User.Templates.VerifyMail
 
 ``` swift
-public struct VerifyMail: HTMLTemplate
+public struct VerifyMail: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct VerifyMail: HTMLTemplate
 ### `init(rootUrl:)`
 
 ``` swift
-public init(rootUrl: String)
+public init(rootUrl: String) 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init(rootUrl: String)
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

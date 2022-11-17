@@ -1,7 +1,7 @@
 # Pages.DashboardSubjectList.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(subjects:)`
 
 ``` swift
-public init(subjects: [Subject.ListOverview])
+public init(subjects: [Subject.ListOverview]) 
 ```

@@ -1,7 +1,7 @@
 # TaskDiscussion.Templates.UserDiscussions.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:discussions:)`
 
 ``` swift
-public init(user: User, discussions: [TaskDiscussion])
+public init(user: User, discussions: [TaskDiscussion]) 
 ```

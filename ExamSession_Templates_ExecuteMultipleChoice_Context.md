@@ -1,7 +1,7 @@
 # ExamSession.Templates.ExecuteMultipleChoice.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,12 @@ public struct Context
 ### `init(multiple:taskContent:user:lastResult:selectedChoises:progressState:)`
 
 ``` swift
-public init(multiple: MultipleChoiceTask, taskContent: TaskPreviewContent, user: User, lastResult: TaskResult?, selectedChoises: [MultipleChoiceTaskChoice.ID] = [], progressState: Sessions.ProgressState)
+public init(
+                multiple: MultipleChoiceTask,
+                taskContent: TaskPreviewContent,
+                user: User,
+                lastResult: TaskResult?,
+                selectedChoises: [MultipleChoiceTaskChoice.ID] = [],
+                progressState: Sessions.ProgressState
+            ) 
 ```

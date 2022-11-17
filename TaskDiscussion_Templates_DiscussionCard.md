@@ -1,7 +1,7 @@
 # TaskDiscussion.Templates.DiscussionCard
 
 ``` swift
-public struct DiscussionCard: HTMLTemplate
+public struct DiscussionCard: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -21,11 +21,11 @@ public typealias Context = [TaskDiscussion]
 ### `scripts`
 
 ``` swift
-var scripts: HTML
+public var scripts: HTML 
 ```
 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

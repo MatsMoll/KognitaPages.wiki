@@ -1,7 +1,7 @@
 # TestSession.Templates.TaskResult
 
 ``` swift
-public struct TaskResult: HTMLTemplate
+public struct TaskResult: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct TaskResult: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

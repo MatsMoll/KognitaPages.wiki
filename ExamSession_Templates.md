@@ -1,5 +1,5 @@
 # ExamSession.Templates
 
 ``` swift
-public enum Templates
+public enum Templates 
 ```

@@ -1,7 +1,7 @@
 # ResourceCardList.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(resources:)`
 
 ``` swift
-public init(resources: [Resource])
+public init(resources: [Resource]) 
 ```

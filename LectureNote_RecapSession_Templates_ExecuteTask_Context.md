@@ -1,7 +1,7 @@
 # LectureNote.RecapSession.Templates.ExecuteTask.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(executeTask:)`
 
 ``` swift
-public init(executeTask: LectureNote.RecapSession.ExecuteTask)
+public init(executeTask: LectureNote.RecapSession.ExecuteTask) 
 ```

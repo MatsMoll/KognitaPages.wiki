@@ -1,7 +1,7 @@
 # User.Templates.Signup.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(showCookieMessage:errorMessage:submittedForm:)`
 
 ``` swift
-public init(showCookieMessage: Bool, errorMessage: String? = nil, submittedForm: User.Create.Data? = nil)
+public init(showCookieMessage: Bool, errorMessage: String? = nil, submittedForm: User.Create.Data? = nil) 
 ```

@@ -1,7 +1,7 @@
 # SessionRepresentable
 
 ``` swift
-public protocol SessionRepresentable: Codable
+public protocol SessionRepresentable: Codable 
 ```
 
 ## Inheritance
@@ -13,35 +13,35 @@ public protocol SessionRepresentable: Codable
 ### subjectName
 
 ``` swift
-var subjectName: String
+var subjectName: String 
 ```
 
 ### title
 
 ``` swift
-var title: String
+var title: String 
 ```
 
 ### sessionUri
 
 ``` swift
-var sessionUri: String
+var sessionUri: String 
 ```
 
 ### executionDate
 
 ``` swift
-var executionDate: Date
+var executionDate: Date 
 ```
 
 ### duration
 
 ``` swift
-var duration: TimeInterval
+var duration: TimeInterval 
 ```
 
 ### isTest
 
 ``` swift
-var isTest: Bool
+var isTest: Bool 
 ```

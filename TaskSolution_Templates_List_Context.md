@@ -1,7 +1,7 @@
 # TaskSolution.Templates.List.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:solutionResources:)`
 
 ``` swift
-public init(user: User, solutionResources: TaskSolution.Resources)
+public init(user: User, solutionResources: TaskSolution.Resources) 
 ```

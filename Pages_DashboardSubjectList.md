@@ -1,7 +1,7 @@
 # Pages.DashboardSubjectList
 
 ``` swift
-public struct DashboardSubjectList: HTMLTemplate
+public struct DashboardSubjectList: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct DashboardSubjectList: HTMLTemplate
 ### `init(context:)`
 
 ``` swift
-public init(context: TemplateValue<Context> = .root())
+public init(context: TemplateValue<Context> = .root()) 
 ```
 
 ## Properties
@@ -21,11 +21,12 @@ public init(context: TemplateValue<Context> = .root())
 ### `context`
 
 ``` swift
-var context
+@TemplateValue(Context.self)
+        public var context
 ```
 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

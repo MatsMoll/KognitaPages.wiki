@@ -1,7 +1,7 @@
 # TermCreateModal
 
 ``` swift
-public struct TermCreateModal: HTMLComponent
+public struct TermCreateModal: HTMLComponent 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public struct TermCreateModal: HTMLComponent
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```
 
 ### `scripts`
 
 ``` swift
-var scripts: HTML
+public var scripts: HTML 
 ```

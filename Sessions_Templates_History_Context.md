@@ -1,7 +1,7 @@
 # Sessions.Templates.History.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:sessions:)`
 
 ``` swift
-public init(user: User, sessions: Sessions.HistoryList)
+public init(user: User, sessions: Sessions.HistoryList) 
 ```

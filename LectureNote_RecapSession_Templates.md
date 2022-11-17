@@ -1,5 +1,1 @@
-# LectureNote.RecapSession.Templates
-
-``` swift
-public enum Templates
-```
+# Extensions on LectureNote.RecapSession.Templates

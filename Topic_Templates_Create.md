@@ -1,7 +1,7 @@
 # Topic.Templates.Create
 
 ``` swift
-public struct Create: HTMLTemplate
+public struct Create: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct Create: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

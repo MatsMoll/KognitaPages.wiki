@@ -1,7 +1,7 @@
 # PractiseSessionResultActionPanel
 
 ``` swift
-public struct PractiseSessionResultActionPanel: HTMLComponent
+public struct PractiseSessionResultActionPanel: HTMLComponent 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct PractiseSessionResultActionPanel: HTMLComponent
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

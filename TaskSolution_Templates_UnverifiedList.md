@@ -1,7 +1,7 @@
 # TaskSolution.Templates.UnverifiedList
 
 ``` swift
-public struct UnverifiedList: HTMLComponent
+public struct UnverifiedList: HTMLComponent 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public struct UnverifiedList: HTMLComponent
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```
 
 ### `scripts`
 
 ``` swift
-var scripts: HTML
+public var scripts: HTML 
 ```

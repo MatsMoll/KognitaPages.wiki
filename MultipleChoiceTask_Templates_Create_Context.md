@@ -1,7 +1,7 @@
 # MultipleChoiceTask.Templates.Create.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:content:isModerator:wasUpdated:isTestable:)`
 
 ``` swift
-public init(user: User, content: MultipleChoiceTask.ModifyContent, isModerator: Bool, wasUpdated: Bool = false, isTestable: Bool = false)
+public init(user: User, content: MultipleChoiceTask.ModifyContent, isModerator: Bool, wasUpdated: Bool = false, isTestable: Bool = false) 
 ```

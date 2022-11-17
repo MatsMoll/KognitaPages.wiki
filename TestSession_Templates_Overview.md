@@ -1,7 +1,7 @@
 # TestSession.Templates.Overview
 
 ``` swift
-public struct Overview: HTMLTemplate
+public struct Overview: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Overview: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

@@ -1,7 +1,7 @@
 # PracticeSession.Templates.ExecuteTypingTask.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,11 @@ public struct Context
 ### `init(taskPreview:user:lastResult:prevAnswer:progressState:)`
 
 ``` swift
-public init(taskPreview: TaskPreviewContent, user: User, lastResult: TaskResult? = nil, prevAnswer: TypingTask.Answer?, progressState: Sessions.ProgressState)
+public init(
+                taskPreview: TaskPreviewContent,
+                user: User,
+                lastResult: TaskResult? = nil,
+                prevAnswer: TypingTask.Answer?,
+                progressState: Sessions.ProgressState
+            ) 
 ```

@@ -1,7 +1,7 @@
 # Subject.Templates.TaskList
 
 ``` swift
-public struct TaskList: HTMLTemplate
+public struct TaskList: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,11 +13,11 @@ public struct TaskList: HTMLTemplate
 ### `context`
 
 ``` swift
-var context: TemplateValue<Subject.Templates.TaskList.Context>
+public var context: TemplateValue<Subject.Templates.TaskList.Context> 
 ```
 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

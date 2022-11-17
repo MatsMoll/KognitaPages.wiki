@@ -1,7 +1,7 @@
 # User.Templates.ResetPassword.Reset.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(token:showCookieMessage:alertMessage:)`
 
 ``` swift
-public init(token: String, showCookieMessage: Bool, alertMessage: (message: String, colorClass: String)? = nil)
+public init(token: String, showCookieMessage: Bool, alertMessage: (message: String, colorClass: String)? = nil) 
 ```

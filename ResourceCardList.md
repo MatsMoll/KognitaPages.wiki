@@ -1,7 +1,7 @@
 # ResourceCardList
 
 ``` swift
-public struct ResourceCardList: HTMLTemplate
+public struct ResourceCardList: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ResourceCardList: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

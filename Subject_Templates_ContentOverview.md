@@ -1,7 +1,7 @@
 # Subject.Templates.ContentOverview
 
 ``` swift
-public struct ContentOverview: HTMLTemplate
+public struct ContentOverview: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct ContentOverview: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

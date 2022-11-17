@@ -1,7 +1,7 @@
 # Pages.PrivacyPolicy.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(showCookieMessage:)`
 
 ``` swift
-public init(showCookieMessage: Bool)
+public init(showCookieMessage: Bool) 
 ```

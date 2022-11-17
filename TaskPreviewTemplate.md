@@ -1,7 +1,7 @@
 # TaskPreviewTemplate
 
 ``` swift
-public struct TaskPreviewTemplate: HTMLComponent
+public struct TaskPreviewTemplate: HTMLComponent 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct TaskPreviewTemplate: HTMLComponent
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

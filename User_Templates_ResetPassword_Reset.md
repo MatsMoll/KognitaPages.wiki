@@ -1,7 +1,7 @@
 # User.Templates.ResetPassword.Reset
 
 ``` swift
-public struct Reset: HTMLTemplate
+public struct Reset: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct Reset: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

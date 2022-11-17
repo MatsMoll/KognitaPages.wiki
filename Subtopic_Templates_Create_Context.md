@@ -1,7 +1,7 @@
 # Subtopic.Templates.Create.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:subject:topics:subtopicInfo:)`
 
 ``` swift
-public init(user: User, subject: Subject, topics: [Topic], subtopicInfo: Subtopic? = nil)
+public init(user: User, subject: Subject, topics: [Topic], subtopicInfo: Subtopic? = nil) 
 ```

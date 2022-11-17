@@ -1,7 +1,7 @@
 # User.Templates.VerifyMail.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(token:)`
 
 ``` swift
-public init(token: User.VerifyEmail.EmailContent)
+public init(token: User.VerifyEmail.EmailContent) 
 ```

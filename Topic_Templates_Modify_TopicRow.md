@@ -1,7 +1,7 @@
 # Topic.Templates.Modify.TopicRow
 
 ``` swift
-public struct TopicRow: HTMLTemplate
+public struct TopicRow: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -21,7 +21,7 @@ public typealias Context = Topic
 ### `init(context:)`
 
 ``` swift
-public init(context: TemplateValue<Context> = .root())
+public init(context: TemplateValue<Context> = .root()) 
 ```
 
 ## Properties
@@ -29,11 +29,12 @@ public init(context: TemplateValue<Context> = .root())
 ### `context`
 
 ``` swift
-var context
+@TemplateValue(Topic.self)
+            public var context
 ```
 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

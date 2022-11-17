@@ -1,5 +1,5 @@
 # Subtopic.Templates
 
 ``` swift
-public struct Templates
+public struct Templates 
 ```

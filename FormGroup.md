@@ -1,7 +1,7 @@
 # FormGroup
 
 ``` swift
-public struct FormGroup: HTMLComponent
+public struct FormGroup: HTMLComponent 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct FormGroup: HTMLComponent
 ### `init(input:)`
 
 ``` swift
-public init(input: () -> FormInput)
+public init(input: () -> FormInput) 
 ```
 
 ### `init(label:input:)`
 
 ``` swift
-public init(label: HTML, input: () -> FormInput)
+public init(label: HTML, input: () -> FormInput) 
 ```
 
 ## Properties
@@ -27,13 +27,13 @@ public init(label: HTML, input: () -> FormInput)
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute] = []
+public var attributes: [HTMLAttribute] = []
 ```
 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```
 
 ## Methods
@@ -41,5 +41,5 @@ var body: HTML
 ### `copy(with:)`
 
 ``` swift
-public func copy(with attributes: [HTMLAttribute]) -> FormGroup
+public func copy(with attributes: [HTMLAttribute]) -> FormGroup 
 ```

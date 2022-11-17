@@ -1,7 +1,7 @@
 # User.Templates.ResetPassword.Start
 
 ``` swift
-public struct Start: HTMLTemplate
+public struct Start: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Start: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,11 +21,11 @@ public init()
 ### `context`
 
 ``` swift
-let context: TemplateValue<Context>
+public let context: TemplateValue<Context> 
 ```
 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

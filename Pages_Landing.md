@@ -3,7 +3,7 @@
 A page giving an overview for the users landing on the website
 
 ``` swift
-public struct Landing: HTMLTemplate
+public struct Landing: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -15,7 +15,7 @@ public struct Landing: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -23,5 +23,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

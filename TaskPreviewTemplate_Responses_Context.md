@@ -1,7 +1,7 @@
 # TaskPreviewTemplate.Responses.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,7 +9,7 @@ public struct Context
 ### `init(responses:)`
 
 ``` swift
-public init(responses: [TaskDiscussionResponse])
+public init(responses: [TaskDiscussionResponse]) 
 ```
 
 ## Properties
@@ -17,5 +17,5 @@ public init(responses: [TaskDiscussionResponse])
 ### `responses`
 
 ``` swift
-let responses: [TaskDiscussionResponse]
+public let responses: [TaskDiscussionResponse]
 ```

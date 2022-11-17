@@ -1,7 +1,7 @@
 # SubjectTest.Templates.StatusSection
 
 ``` swift
-public struct StatusSection: HTMLTemplate
+public struct StatusSection: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -21,7 +21,7 @@ public typealias Context = SubjectTest.CompletionStatus
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -29,5 +29,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

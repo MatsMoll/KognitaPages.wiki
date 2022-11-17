@@ -1,7 +1,7 @@
 # Pages.NotFoundError
 
 ``` swift
-public struct NotFoundError: HTMLPage
+public struct NotFoundError: HTMLPage 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct NotFoundError: HTMLPage
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

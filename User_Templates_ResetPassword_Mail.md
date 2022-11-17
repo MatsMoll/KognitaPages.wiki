@@ -1,7 +1,7 @@
 # User.Templates.ResetPassword.Mail
 
 ``` swift
-public struct Mail: HTMLTemplate
+public struct Mail: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Mail: HTMLTemplate
 ### `init(rootUrl:)`
 
 ``` swift
-public init(rootUrl: String)
+public init(rootUrl: String) 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init(rootUrl: String)
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

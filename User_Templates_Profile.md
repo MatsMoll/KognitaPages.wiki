@@ -1,7 +1,7 @@
 # User.Templates.Profile
 
 ``` swift
-public struct Profile: HTMLTemplate
+public struct Profile: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct Profile: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

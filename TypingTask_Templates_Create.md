@@ -1,7 +1,7 @@
 # TypingTask.Templates.Create
 
 ``` swift
-public struct Create: TemplateView
+public struct Create: TemplateView 
 ```
 
 ## Inheritance
@@ -13,5 +13,5 @@ public struct Create: TemplateView
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

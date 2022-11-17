@@ -3,7 +3,7 @@
 Presenting an compendum for in a given subject
 
 ``` swift
-public struct Compendium: HTMLTemplate
+public struct Compendium: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -15,5 +15,5 @@ public struct Compendium: HTMLTemplate
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

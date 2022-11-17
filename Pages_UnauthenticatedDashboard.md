@@ -1,7 +1,7 @@
 # Pages.UnauthenticatedDashboard
 
 ``` swift
-public struct UnauthenticatedDashboard: HTMLTemplate
+public struct UnauthenticatedDashboard: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct UnauthenticatedDashboard: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

@@ -1,7 +1,7 @@
 # Dropdown
 
 ``` swift
-public struct Dropdown: HTMLComponent, AttributeNode
+public struct Dropdown: HTMLComponent, AttributeNode 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct Dropdown: HTMLComponent, AttributeNode
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```
 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```
 
 ## Methods
@@ -27,5 +27,5 @@ var body: HTML
 ### `copy(with:)`
 
 ``` swift
-public func copy(with attributes: [HTMLAttribute]) -> Dropdown
+public func copy(with attributes: [HTMLAttribute]) -> Dropdown 
 ```

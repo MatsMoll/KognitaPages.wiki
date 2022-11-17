@@ -1,7 +1,7 @@
 # Sessions.ProgressState
 
 ``` swift
-public struct ProgressState: Codable
+public struct ProgressState: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct ProgressState: Codable
 ### `init(progress:numberOfTaskGoal:currentTaskIndex:sessionID:)`
 
 ``` swift
-public init(progress: Int, numberOfTaskGoal: Int, currentTaskIndex: Int, sessionID: Sessions.ID)
+public init(progress: Int, numberOfTaskGoal: Int, currentTaskIndex: Int, sessionID: Sessions.ID) 
 ```
 
 ## Properties
@@ -21,23 +21,23 @@ public init(progress: Int, numberOfTaskGoal: Int, currentTaskIndex: Int, session
 ### `progress`
 
 ``` swift
-let progress: Int
+public let progress: Int
 ```
 
 ### `numberOfTaskGoal`
 
 ``` swift
-let numberOfTaskGoal: Int
+public let numberOfTaskGoal: Int
 ```
 
 ### `currentTaskIndex`
 
 ``` swift
-let currentTaskIndex: Int
+public let currentTaskIndex: Int
 ```
 
 ### `sessionID`
 
 ``` swift
-let sessionID: Sessions.ID
+public let sessionID: Sessions.ID
 ```

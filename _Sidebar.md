@@ -145,3 +145,34 @@
   - [SessionRepresentable](./SessionRepresentable)
 
 </details>
+
+<details>
+<summary>Extensions</summary>
+
+  - [Anchor](./Anchor)
+  - [Button](./Button)
+  - [Comparable](./Comparable)
+  - [ExamSession](./ExamSession)
+  - [LectureNote](./LectureNote)
+  - [LectureNote.RecapSession](./LectureNote.RecapSession)
+  - [LectureNote.RecapSession.Templates](./LectureNote.RecapSession.Templates)
+  - [MultipleChoiceTask](./MultipleChoiceTask)
+  - [PracticeSession](./PracticeSession)
+  - [PracticeSession.Overview](./PracticeSession.Overview)
+  - [Sequence](./Sequence)
+  - [Sessions](./Sessions)
+  - [Strideable](./Strideable)
+  - [Subject](./Subject)
+  - [Subject.Templates.Details](./Subject.Templates.Details)
+  - [SubjectTest](./SubjectTest)
+  - [Subtopic](./Subtopic)
+  - [TaskDiscussion](./TaskDiscussion)
+  - [TaskSolution](./TaskSolution)
+  - [TestSession](./TestSession)
+  - [TestSession.CompletedOverview](./TestSession.CompletedOverview)
+  - [Topic](./Topic)
+  - [TypingTask](./TypingTask)
+  - [User](./User)
+  - [User.Templates.ResetPassword](./User.Templates.ResetPassword)
+
+</details>

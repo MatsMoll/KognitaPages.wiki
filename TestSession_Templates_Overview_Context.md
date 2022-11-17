@@ -1,7 +1,7 @@
 # TestSession.Templates.Overview.Context
 
 ``` swift
-public struct Context
+public struct Context 
 ```
 
 ## Initializers
@@ -9,5 +9,5 @@ public struct Context
 ### `init(user:overview:)`
 
 ``` swift
-public init(user: User, overview: TestSession.PreSubmitOverview)
+public init(user: User, overview: TestSession.PreSubmitOverview) 
 ```

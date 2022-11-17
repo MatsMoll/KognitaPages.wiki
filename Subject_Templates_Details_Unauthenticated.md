@@ -1,7 +1,7 @@
 # Subject.Templates.Details.Unauthenticated
 
 ``` swift
-public struct Unauthenticated: HTMLTemplate
+public struct Unauthenticated: HTMLTemplate 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct Unauthenticated: HTMLTemplate
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ## Properties
@@ -21,5 +21,5 @@ public init()
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```

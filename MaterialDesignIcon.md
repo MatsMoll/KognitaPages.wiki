@@ -1,7 +1,7 @@
 # MaterialDesignIcon
 
 ``` swift
-public struct MaterialDesignIcon: HTMLComponent, AttributeNode
+public struct MaterialDesignIcon: HTMLComponent, AttributeNode 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct MaterialDesignIcon: HTMLComponent, AttributeNode
 ### `attributes`
 
 ``` swift
-var attributes: [HTMLAttribute]
+public var attributes: [HTMLAttribute]
 ```
 
 ### `body`
 
 ``` swift
-var body: HTML
+public var body: HTML 
 ```
 
 ## Methods
@@ -27,5 +27,5 @@ var body: HTML
 ### `copy(with:)`
 
 ``` swift
-public func copy(with attributes: [HTMLAttribute]) -> MaterialDesignIcon
+public func copy(with attributes: [HTMLAttribute]) -> MaterialDesignIcon 
 ```
